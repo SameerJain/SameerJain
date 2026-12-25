@@ -2,6 +2,22 @@
 <img src="https://github.com/SameerJain/SameerJain/blob/main/final.jpg" style="width: 100%" />
 </div>  
 
+I'm a computer science student at the University at Buffalo, graduating in May 2027. My site is [sameerjaintech.com](https://sameerjaintech.com).
+
+## Projects
+
+- [**Dorm Mart**](https://github.com/SameerJain/Dorm-Mart): a marketplace where UB students buy and sell campus goods, live at [dormmart.me](https://dormmart.me). React, PHP and MySQL.
+- [**Sama-tracker**](https://github.com/SameerJain/Sama-tracker): a Discord bot that follows Smash players and tournaments on start.gg and Slippi.
+- [**Samarchy**](https://github.com/SameerJain/samarchy): one theme for your whole Windows desktop. Rust.
+- [**Tournament stats**](https://github.com/SameerJain/smash-tournament-parser): charts and matchup tables for any Smash tournament series, [live here](https://sameerjain.github.io/smash-tournament-parser/). Python and JavaScript.
+- [**AI Resume Reviewer**](https://github.com/SameerJain/368FinalFolder): compares a resume with a job post using a model on your own computer. Python and Ollama.
+
+## Agentic coding
+
+I use Claude Code, Codex and OpenCode next to my editor. They share one set of rules and skills, which I keep in [ai-skills](https://github.com/SameerJain/ai-skills). WakaTime tracks my time across the editors and the agents.
+
+[![wakatime](https://wakatime.com/badge/user/67f40ff0-38fa-43e0-b691-9c2b2e7c5563.svg)](https://wakatime.com/@67f40ff0-38fa-43e0-b691-9c2b2e7c5563)
+
 ## My Skill Set
 <div align="center">
   
@@ -50,9 +66,6 @@
 <div align="center">
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=SameerJain&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SameerJain&layout=compact&theme=tokyonight" height="150" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=SameerJain&show_icons=true&theme=tokyonight" />
   <br/><br/>
 </div>
 
@@ -73,8 +86,6 @@
 </div>
 
 ---
-
-[![wakatime](https://wakatime.com/badge/user/67f40ff0-38fa-43e0-b691-9c2b2e7c5563.svg)](https://wakatime.com/@67f40ff0-38fa-43e0-b691-9c2b2e7c5563)
 
 <div align="center">
   <em>"Do" or "Do Not," there is no "try" - Yoda 
