@@ -10,7 +10,7 @@ I'm a computer science student at the University at Buffalo. My site is [sameerj
 - [**Sama-tracker**](https://github.com/SameerJain/Sama-tracker): a Discord bot that follows Smash players and tournaments on start.gg and Slippi.
 - [**Samarchy**](https://github.com/SameerJain/samarchy): one theme for your whole Windows desktop. Rust.
 - [**Tournament stats**](https://github.com/SameerJain/smash-tournament-parser): charts and matchup tables for any Smash tournament series, live for [UB Smash](https://ub-smash.vercel.app) and [Monday Night SmashBall](https://monday-night-smashball.vercel.app). Python and JavaScript.
-- [**AI Resume Reviewer**](https://github.com/SameerJain/368FinalFolder): compares a resume with a job post using a model on your own computer. Python and Ollama.
+- [**Breathe Buffalo**](https://github.com/SameerJain/Breathe-Buffalo): a live map of air quality and wildfires, made for the Clean Air Coalition of Western New York, at [breathe-buffalo.vercel.app](https://breathe-buffalo.vercel.app). React and JavaScript.
 
 ## My Skill Set
 <div align="center">
